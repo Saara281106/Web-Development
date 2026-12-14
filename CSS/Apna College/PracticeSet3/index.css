@@ -19,15 +19,19 @@ body {
 }
 
 #box1 {
+  margin-top: 3px;
   color: rgb(231, 173, 39);
 }
 #box2 {
+  margin-top: 3px;
   color: white;
 }
 #box3 {
+  margin-top: 3px;
   color: white;
 }
 #box4 {
+  margin-top: 3px;
   color: white;
 }
 #box5 {
@@ -52,41 +56,38 @@ body {
   padding-left: 3px;
   padding-right: 3px;
 }
-.hw{
-    color: beige;
-    margin-left: 28px;
+.hw {
+  color: beige;
+  margin-left: 28px;
 }
 
-.trafficLight{
-    background-color: black;
-    height: 300px;
-    width: 180px;
-    margin-left: 20px;
-    padding-top: 18px;
+.trafficLight {
+  background-color: black;
+  height: 300px;
+  width: 180px;
+  margin-left: 20px;
+  padding-top: 18px;
 }
-.red{
-    height: 90px;
-    width: 90px;
-    background-color: red;
-    border-radius: 50%;
-    margin-left: 40px;
-
+.red {
+  height: 90px;
+  width: 90px;
+  background-color: red;
+  border-radius: 50%;
+  margin-left: 40px;
 }
-.yellow{
-    height: 90px;
-    width: 90px;
-    background-color: yellow;
-    border-radius: 50%;
-    margin-left: 40px;
-    margin-top: 9px;
-
+.yellow {
+  height: 90px;
+  width: 90px;
+  background-color: yellow;
+  border-radius: 50%;
+  margin-left: 40px;
+  margin-top: 9px;
 }
-.green{
-    height: 90px;
-    width: 90px;
-    background-color: green;
-    border-radius: 50%;
-    margin-left: 40px;
-    margin-top: 9px;
-
+.green {
+  height: 90px;
+  width: 90px;
+  background-color: green;
+  border-radius: 50%;
+  margin-left: 40px;
+  margin-top: 9px;
 }
