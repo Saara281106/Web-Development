@@ -1,0 +1,42 @@
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: black;
+    height: 8vh;
+}
+
+a{
+    text-decoration: none;
+    color: aliceblue;
+    font-size: larger;
+}
+
+#name{
+    color: rgb(0, 255, 94);
+    font-family: cursive;
+    font-size: x-large;
+}
+
+ul{
+    list-style-type: none;
+}
+
+.box{
+    background-color: coral;
+    height: 200px;
+    width: 200px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.boxI{
+    background-color: cornflowerblue;
+    height: 50%;
+    width: 50%;
+
+    /* Has more priority */
+    align-self: flex-start;
+}
