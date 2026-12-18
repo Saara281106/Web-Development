@@ -1,0 +1,45 @@
+.container {
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+h1 {
+  font-size: 60px;
+}
+
+.loader {
+  margin-top: 60px;
+  height: 60px;
+  width: 60px;
+  border: 6px solid black;
+  border-bottom: 6px solid white;
+  border-radius: 100%;
+  /* animation-name: originalLoader;
+  animation-duration: 2s;
+  animation-iteration-count: infinite; */
+
+  animation: originalLoader 1s ease-in 0s infinite normal;
+}
+
+@keyframes originalLoader {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes loaderAnimation {
+  from {
+    transform: rotate(0deg);
+    border: 3px solid gray;
+  }
+  to {
+    transform: rotate(360deg);
+    border: 10px solid black;
+  }
+}
