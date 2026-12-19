@@ -1,0 +1,36 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.upper{
+    background-color: rgb(3, 3, 44);
+    display: flex;
+    justify-content: space-between;
+}
+.logo{
+    background-color: rgb(3, 3, 44);
+    border: 0;
+    background-image: url("./amazon_logo.png");
+    background-size: cover;
+    height: 67px;
+    width: 130px;
+}
+
+.but{
+    background-color: rgb(3, 3, 44);
+    color: aliceblue;
+    border: 0;
+}
+.textDelivery{
+    font-weight: lighter;
+}
+.textLocation{
+    font-weight: bolder;
+}
+
+
+
+
+
+
